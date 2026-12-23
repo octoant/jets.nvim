@@ -19,6 +19,7 @@ function M.setup()
     )
     return false
   end
+  require("jets.options")
   return true
 end
 

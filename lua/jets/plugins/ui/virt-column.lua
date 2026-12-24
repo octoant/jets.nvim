@@ -1,6 +1,7 @@
 return {
   {
     "lukas-reineke/virt-column.nvim",
+    provides = "guides",
     event = "VeryLazy",
     opts = {
       char = "▕",
